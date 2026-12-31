@@ -1,0 +1,30 @@
+import type { Medicine } from "@/types";
+
+// Demonstration values only. Not a real price list or stock count.
+export const MEDICINES: Medicine[] = [
+  { code: "MED-001", name: "Panadol 500mg", generic: "Paracetamol", category: "Analgesic", unitPrice: 120, stock: 240 },
+  { code: "MED-002", name: "Brufen 400mg", generic: "Ibuprofen", category: "Analgesic", unitPrice: 185, stock: 96 },
+  { code: "MED-003", name: "Augmentin 625mg", generic: "Amoxicillin + Clavulanic acid", category: "Antibiotic", unitPrice: 890, stock: 42 },
+  { code: "MED-004", name: "Amoxil 500mg", generic: "Amoxicillin", category: "Antibiotic", unitPrice: 340, stock: 18 },
+  { code: "MED-005", name: "Azithral 500mg", generic: "Azithromycin", category: "Antibiotic", unitPrice: 760, stock: 30 },
+  { code: "MED-006", name: "Losec 20mg", generic: "Omeprazole", category: "Gastro", unitPrice: 275, stock: 64 },
+  { code: "MED-007", name: "Gaviscon Liquid", generic: "Sodium alginate", category: "Gastro", unitPrice: 690, stock: 12 },
+  { code: "MED-008", name: "Cetrizine 10mg", generic: "Cetirizine", category: "Antihistamine", unitPrice: 95, stock: 150 },
+  { code: "MED-009", name: "Telfast 180mg", generic: "Fexofenadine", category: "Antihistamine", unitPrice: 520, stock: 55 },
+  { code: "MED-010", name: "Glucophage 500mg", generic: "Metformin", category: "Diabetes", unitPrice: 210, stock: 110 },
+  { code: "MED-011", name: "Amaryl 2mg", generic: "Glimepiride", category: "Diabetes", unitPrice: 480, stock: 8 },
+  { code: "MED-012", name: "Concor 5mg", generic: "Bisoprolol", category: "Cardiac", unitPrice: 360, stock: 70 },
+  { code: "MED-013", name: "Amlodipine 5mg", generic: "Amlodipine", category: "Cardiac", unitPrice: 45, stock: 300 },
+  { code: "MED-014", name: "Lipitor 20mg", generic: "Atorvastatin", category: "Cardiac", unitPrice: 620, stock: 26 },
+  { code: "MED-015", name: "Ventolin Inhaler", generic: "Salbutamol", category: "Respiratory", unitPrice: 1150, stock: 14 },
+  { code: "MED-016", name: "Seretide 125 Inhaler", generic: "Fluticasone + Salmeterol", category: "Respiratory", unitPrice: 3450, stock: 6 },
+  { code: "MED-017", name: "Coldrex Hotcold", generic: "Paracetamol + Pseudoephedrine", category: "Cold & Flu", unitPrice: 150, stock: 88 },
+  { code: "MED-018", name: "Vicks VapoRub 50g", generic: "Menthol + Camphor", category: "Cold & Flu", unitPrice: 480, stock: 40 },
+  { code: "MED-019", name: "Dettol Antiseptic 250ml", generic: "Chloroxylenol", category: "First Aid", unitPrice: 420, stock: 35 },
+  { code: "MED-020", name: "Betadine Solution 100ml", generic: "Povidone-iodine", category: "First Aid", unitPrice: 310, stock: 28 },
+  { code: "MED-021", name: "Vitamin C 1000mg", generic: "Ascorbic acid", category: "Supplements", unitPrice: 980, stock: 60 },
+  { code: "MED-022", name: "Calcium D3 Tablets", generic: "Calcium carbonate + D3", category: "Supplements", unitPrice: 1250, stock: 45 },
+  { code: "MED-023", name: "Omega-3 1000mg", generic: "Fish oil", category: "Supplements", unitPrice: 1690, stock: 9 },
+  { code: "MED-024", name: "Metronidazole 400mg", generic: "Metronidazole", category: "Antibiotic", unitPrice: 65, stock: 180 },
+  { code: "MED-025", name: "Cefalexin 500mg", generic: "Cefalexin", category: "Antibiotic", unitPrice: 410, stock: 4 },
+];
